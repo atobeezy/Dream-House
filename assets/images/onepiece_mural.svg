@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0a0010"/>
+      <stop offset="50%" stop-color="#100020"/>
+      <stop offset="100%" stop-color="#0a0010"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="500" fill="url(#bg3)"/>
+  <!-- Skull / jolly roger -->
+  <circle cx="600" cy="220" r="100" fill="#1a1a1a" stroke="#cc8800" stroke-width="3"/>
+  <circle cx="560" cy="200" r="22" fill="#cc8800"/>
+  <circle cx="640" cy="200" r="22" fill="#cc8800"/>
+  <ellipse cx="600" cy="240" rx="35" ry="20" fill="#cc8800"/>
+  <!-- Crossbones -->
+  <line x1="450" y1="290" x2="750" y2="290" stroke="#cc8800" stroke-width="12" stroke-linecap="round"/>
+  <line x1="460" y1="300" x2="740" y2="280" stroke="#1a1a1a" stroke-width="6"/>
+  <!-- Title -->
+  <text x="600" y="420" text-anchor="middle" font-family="Georgia, serif" font-size="90" font-weight="bold" fill="#e8a000" letter-spacing="8" opacity="0.95">ONE PIECE</text>
+  <text x="600" y="470" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#ff6600" letter-spacing="14">STRAW HAT PIRATES</text>
+  <!-- Decorative lines -->
+  <line x1="100" y1="390" x2="400" y2="390" stroke="#662200" stroke-width="1"/>
+  <line x1="800" y1="390" x2="1100" y2="390" stroke="#662200" stroke-width="1"/>
+  <rect x="4" y="4" width="1192" height="492" fill="none" stroke="#cc8800" stroke-width="2" rx="2"/>
+</svg>

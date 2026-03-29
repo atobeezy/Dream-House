@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#000a00"/>
+      <stop offset="100%" stop-color="#0a0a00"/>
+    </linearGradient>
+    <radialGradient id="glow2" cx="50%" cy="45%" r="40%">
+      <stop offset="0%" stop-color="#00ff44" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#00ff44" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur2"><feGaussianBlur stdDeviation="10"/></filter>
+  </defs>
+  <rect width="600" height="900" fill="url(#bg2)"/>
+  <ellipse cx="300" cy="400" rx="220" ry="240" fill="url(#glow2)" filter="url(#blur2)"/>
+  <!-- Three sword slashes -->
+  <line x1="180" y1="150" x2="420" y2="600" stroke="#88ff88" stroke-width="4" opacity="0.7"/>
+  <line x1="200" y1="180" x2="440" y2="550" stroke="#88ff88" stroke-width="2" opacity="0.4"/>
+  <line x1="120" y1="250" x2="480" y2="500" stroke="#88ff88" stroke-width="3" opacity="0.5"/>
+  <!-- Sword handles -->
+  <rect x="290" y="200" width="20" height="80" fill="#888" rx="3"/>
+  <rect x="275" y="265" width="50" height="10" fill="#666" rx="2"/>
+  <!-- Body silhouette -->
+  <ellipse cx="300" cy="480" rx="70" ry="120" fill="#050a05" opacity="0.95"/>
+  <!-- Bandana shape -->
+  <path d="M230 300 Q300 260 370 300 L380 330 Q300 310 220 330 Z" fill="#22aa22" opacity="0.8"/>
+  <!-- ONE PIECE title -->
+  <text x="300" y="750" text-anchor="middle" font-family="Georgia, serif" font-size="72" font-weight="bold" fill="#00cc44" letter-spacing="6">ONE PIECE</text>
+  <text x="300" y="800" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#44ff88" letter-spacing="8">RORONOA ZORO</text>
+  <text x="300" y="850" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#226622" letter-spacing="4">WORLD'S GREATEST SWORDSMAN</text>
+  <rect x="8" y="8" width="584" height="884" fill="none" stroke="#00aa33" stroke-width="3" rx="4"/>
+  <rect x="14" y="14" width="572" height="872" fill="none" stroke="#004418" stroke-width="1" rx="3"/>
+</svg>

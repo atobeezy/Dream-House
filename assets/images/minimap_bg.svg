@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300">
+  <rect width="300" height="300" fill="rgba(0,0,0,0)" rx="8"/>
+  <rect x="2" y="2" width="296" height="296" fill="none" stroke="#e8d5a3" stroke-width="1.5" rx="6" opacity="0.6"/>
+  <!-- House footprint schematic -->
+  <rect x="60" y="60" width="120" height="90" fill="none" stroke="#e8d5a3" stroke-width="1.5" opacity="0.7"/>
+  <!-- Garage 1 -->
+  <rect x="25" y="70" width="35" height="40" fill="none" stroke="#6cc0ff" stroke-width="1" opacity="0.6"/>
+  <!-- Garage 2 -->
+  <rect x="180" y="55" width="75" height="55" fill="none" stroke="#6cc0ff" stroke-width="1" opacity="0.6"/>
+  <!-- Pool -->
+  <rect x="35" y="165" width="90" height="35" fill="none" stroke="#00ccff" stroke-width="1.5" opacity="0.7"/>
+  <!-- Wellness wing -->
+  <rect x="25" y="110" width="35" height="40" fill="none" stroke="#88ffaa" stroke-width="1" opacity="0.5"/>
+  <!-- Player dot -->
+  <circle cx="150" cy="150" r="5" fill="#ff4444" opacity="0.9"/>
+  <circle cx="150" cy="150" r="9" fill="none" stroke="#ff4444" stroke-width="1" opacity="0.5"/>
+  <!-- Label -->
+  <text x="150" y="285" text-anchor="middle" font-family="monospace" font-size="10" fill="#e8d5a3" opacity="0.7" letter-spacing="2">APEX RESIDENCE</text>
+</svg>
